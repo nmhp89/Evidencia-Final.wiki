@@ -14,3 +14,5 @@ En la segunda JFrame se encuentra el resto del código y FrontEnd del programa, 
 •	Con ayuda de ComboBox podemos elegir que doctor necesitamos seguido del paciente y más adelante escribir la receta preescrita
 Al presionar el botón de Crear Cita, nos manda una pantalla emergente en la cual aparecen los datos necesarios que necesitamos conocer para cada cita nueva que se cree.
 
+
+
